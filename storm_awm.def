@@ -1,0 +1,44 @@
+;                             	       _______
+; ____________________________________/ STORM \__________________________________
+;|_______________________________________________________________________________|
+;|		       By Alucard (alucard_1610@hotmail.com)			 |
+;|_________________ & WhiteMagic2002 (WhiteMagic2002@hotmail.com) _______________|
+                   \_____________________________________________/
+
+; Player information
+[Info]
+name ="Storm"
+displayname ="Storm"
+versiondate =03,23,2006
+mugenversion =1.0
+author ="Alucard & WhiteMagic2002 & Mazemerald"
+       ;"Edited by 087-B & miyamoto96"
+       ;"cormano/MMV Fix"
+pal.defaults	=1,2,3,4,5,6
+
+; Files for the player
+[Files]
+;cmd     = storm_AI_hard.cmd   ;Command set with AI
+;cmd     = storm_AI.cmd   ;Command set with AI
+cmd     =storm.cmd
+cns     =storm.cns
+st      =storm.cns
+stcommon =common1.cns
+sprite  =storm.sff
+anim    =storm.air
+sound  =storm.snd
+pal1=pal/px1.act
+pal2=pal/px2.act
+pal3=pal/px3.act
+pal4=pal/px4.act
+pal5=pal/px5.act
+pal6=pal/px6.act
+st1=storm2.cns
+st2=specials.cns
+st3=hypers.cns
+st4=other.cns
+st5=helpers.cns
+
+[Arcade]
+intro.storyboard =intro.def
+ending.storyboard=ending.def
